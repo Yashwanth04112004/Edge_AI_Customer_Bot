@@ -1,0 +1,14 @@
+# Core dependencies
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.2
+
+# Web interface
+streamlit==1.28.1
+
+# API and utilities
+requests==2.31.0
+psutil==5.9.5
+
+# Note: Ollama is installed separately
+# Install from: https://ollama.com

@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "category": "greeting",
+    "question": "hello",
+    "answer": "Hello! Welcome to our store. How can I help you today?",
+    "keywords": ["hi", "hey", "greetings", "good morning", "good afternoon", "good evening"]
+  },
+  {
+    "id": 2,
+    "category": "greeting",
+    "question": "how are you",
+    "answer": "I'm doing well, thank you for asking! How can I assist you with your shopping today?",
+    "keywords": ["how are you", "how do you do", "you alright"]
+  },
+  {
+    "id": 3,
+    "category": "identity",
+    "question": "what is your name",
+    "answer": "I'm your Retail Assistant Bot! I'm here to help you with questions about our store, products, returns, and more. What can I help you with?",
+    "keywords": ["your name", "who are you", "called", "bot name"]
+  },
+  {
+    "id": 4,
+    "category": "identity",
+    "question": "who created you",
+    "answer": "I was created by our development team to assist customers like you with their shopping experience. I'm an edge AI bot running locally in our store!",
+    "keywords": ["created you", "made you", "developer", "who built"]
+  },
+  {
+    "id": 5,
+    "category": "return_policy",
+    "question": "what is your return policy",
+    "answer": "We accept returns within 30 days of purchase with original receipt. Items must be unworn, unwashed, and have all original tags attached. Refunds are processed to the original payment method within 5-7 business days.",
+    "keywords": ["return", "refund", "money back", "bring back", "take back", "exchange"]
+  },
+  {
+    "id": 6,
+    "category": "return_policy",
+    "question": "can I return items without a receipt",
+    "answer": "Yes, you can return items without a receipt, but you'll receive store credit at the current selling price. A valid government-issued ID is required for receiptless returns, and there's a limit of $100 per year for no-receipt returns.",
+    "keywords": ["no receipt", "without receipt", "lost receipt", "missing receipt"]
+  },
+  {
+    "id": 7,
+    "category": "return_policy",
+    "question": "what items are non-returnable",
+    "answer": "The following items cannot be returned: clearance merchandise (final sale), underwear and swimwear (for hygiene reasons), gift cards, and personalized/custom items. All other items follow our standard 30-day return policy.",
+    "keywords": ["cannot return", "non-returnable", "final sale", "clearance", "exceptions"]
+  },
+  {
+    "id": 8,
+    "category": "return_policy",
+    "question": "how long do refunds take",
+    "answer": "Refunds typically process within 5-7 business days after we receive your return. Credit card refunds may take an additional 2-3 billing cycles to appear on your statement. Cash purchases over $10 are refunded in cash.",
+    "keywords": ["refund time", "how long refund", "when refund", "refund processing"]
+  },
+  {
+    "id": 9,
+    "category": "store_hours",
+    "question": "what are your store hours",
+    "answer": "Our regular store hours are: Monday to Saturday: 9:00 AM to 9:00 PM, Sunday: 10:00 AM to 6:00 PM. We are closed on Thanksgiving Day and Christmas Day.",
+    "keywords": ["hours", "open", "close", "timing", "when are you open", "opening time", "closing time"]
+  },
+  {
+    "id": 10,
+    "category": "store_hours",
+    "question": "are you open on holidays",
+    "answer": "We are closed on Thanksgiving Day and Christmas Day. On New Year's Day, Easter Sunday, and Independence Day, we operate on reduced hours from 10:00 AM to 4:00 PM. Please check with your local store for specific holiday hours.",
+    "keywords": ["holiday hours", "holiday open", "thanksgiving", "christmas", "new year", "easter"]
+  },
+  {
+    "id": 11,
+    "category": "store_hours",
+    "question": "are you open on sunday",
+    "answer": "Yes, we are open on Sundays from 10:00 AM to 6:00 PM. This is our reduced Sunday schedule.",
+    "keywords": ["sunday", "sun hours", "weekend hours"]
+  },
+  {
+    "id": 12,
+    "category": "exchanges",
+    "question": "how do exchanges work",
+    "answer": "Exchanges are simple! Bring the item with original tags and receipt to any store. If the new item costs more, you pay the difference; if it costs less, you receive store credit for the difference. Exchanges must be done within 30 days.",
+    "keywords": ["exchange", "swap", "different size", "different color", "change item"]
+  },
+  {
+    "id": 13,
+    "category": "exchanges",
+    "question": "can I exchange an item for a different size",
+    "answer": "Absolutely! Size exchanges are welcome. If we don't have your size in stock, we can order it for you with free shipping, or you can receive store credit and check back later.",
+    "keywords": ["size exchange", "different size", "wrong size", "size issue"]
+  },
+  {
+    "id": 14,
+    "category": "online_orders",
+    "question": "can I return online purchases in-store",
+    "answer": "Yes! You can return online purchases to any of our physical store locations. Just bring the item and the packing slip or order confirmation email (printed or on your phone). In-store returns are processed immediately.",
+    "keywords": ["online return", "internet order", "website purchase", "online order"]
+  },
+  {
+    "id": 15,
+    "category": "online_orders",
+    "question": "how do I return an online order by mail",
+    "answer": "To return an online order by mail, use the prepaid return label included in your package. Repackage the item securely, attach the label, and drop it off at any USPS location. The return cost will be deducted from your refund.",
+    "keywords": ["mail return", "ship back", "online return mail", "return by mail"]
+  },
+  {
+    "id": 16,
+    "category": "price_match",
+    "question": "do you offer price matching",
+    "answer": "Yes, we offer price matching! If you find a lower price at a local competitor (within 25 miles) or on major online retailers like Amazon, Target, or Walmart, show us at the time of purchase and we'll match it.",
+    "keywords": ["price match", "match price", "lower price", "cheaper elsewhere", "best price"]
+  },
+  {
+    "id": 17,
+    "category": "price_match",
+    "question": "what are your price match restrictions",
+    "answer": "Price match restrictions include: competitor must have item in stock, excludes clearance/closeout prices, limited to one price match per customer per day, and does not apply to third-party sellers on marketplace sites.",
+    "keywords": ["price match restrictions", "price match rules", "exclusions", "conditions"]
+  },
+  {
+    "id": 18,
+    "category": "gift_cards",
+    "question": "do gift cards expire",
+    "answer": "No, our gift cards never expire. There are also no inactivity fees. The full balance remains until used. Gift cards can be used at any store location or online.",
+    "keywords": ["gift card expire", "gift card valid", "gift card time limit", "expiration"]
+  },
+  {
+    "id": 19,
+    "category": "gift_cards",
+    "question": "how do I check my gift card balance",
+    "answer": "You can check your gift card balance in three ways: 1) In-store at any register, 2) Online at our website, or 3) By calling 1-800-555-0123 and following the automated prompts.",
+    "keywords": ["gift card balance", "check balance", "how much on gift card", "balance inquiry"]
+  },
+  {
+    "id": 20,
+    "category": "gift_cards",
+    "question": "can I use multiple gift cards",
+    "answer": "Yes, you can use up to 3 gift cards per transaction. They can be combined with other payment methods (cash, credit/debit cards). Any remaining balance after using gift cards must be paid with another form of payment.",
+    "keywords": ["multiple gift cards", "more than one gift card", "combine gift cards"]
+  },
+  {
+    "id": 21,
+    "category": "payment",
+    "question": "what payment methods do you accept",
+    "answer": "We accept: Visa, Mastercard, American Express, Discover, cash, our store credit card, PayPal (online), Apple Pay, Google Pay, and Samsung Pay. We do not accept personal checks.",
+    "keywords": ["payment", "pay", "credit card", "cash", "apple pay", "google pay", "methods"]
+  },
+  {
+    "id": 22,
+    "category": "payment",
+    "question": "do you offer store credit cards",
+    "answer": "Yes! Apply for our store credit card and get 15% off your first purchase. Benefits include: 5% back in rewards, exclusive cardholder events, special financing offers, and no annual fee.",
+    "keywords": ["store credit card", "store card", "credit card application", "store credit"]
+  },
+  {
+    "id": 23,
+    "category": "shipping",
+    "question": "what are your shipping options",
+    "answer": "We offer: Standard (5-7 business days, $5.99), Expedited (2-3 business days, $12.99), and Express (1-2 business days, $19.99). Free standard shipping on orders over $50.",
+    "keywords": ["shipping", "delivery", "ship", "deliver", "shipping options", "delivery options"]
+  },
+  {
+    "id": 24,
+    "category": "shipping",
+    "question": "do you offer free shipping",
+    "answer": "Yes! Free standard shipping on all orders over $50 within the continental US. Store cardholders always get free shipping, no minimum. Sign up for our email newsletter to receive free shipping codes.",
+    "keywords": ["free shipping", "free delivery", "shipping cost", "delivery cost"]
+  },
+  {
+    "id": 25,
+    "category": "products",
+    "question": "what products do you sell",
+    "answer": "We sell a wide range of products including clothing (men's, women's, and children's), accessories, shoes, home goods, electronics, beauty products, and gift items. We carry both national brands and our own exclusive collections.",
+    "keywords": ["products", "sell", "merchandise", "items", "what do you have", "categories"]
+  },
+  {
+    "id": 26,
+    "category": "products",
+    "question": "what brands do you carry",
+    "answer": "We carry popular brands including Nike, Adidas, Levi's, Calvin Klein, Tommy Hilfiger, and many more. We also have our exclusive store brand 'Essentials' which offers great quality at affordable prices.",
+    "keywords": ["brands", "brands you carry", "designers", "labels", "name brands"]
+  },
+  {
+    "id": 27,
+    "category": "products",
+    "question": "do you sell electronics",
+    "answer": "Yes, we sell electronics including headphones, speakers, smart home devices, phone accessories, and small appliances. For larger electronics, please check our website or visit our electronics department in-store.",
+    "keywords": ["electronics", "gadgets", "tech", "headphones", "speakers", "appliances"]
+  },
+  {
+    "id": 28,
+    "category": "products",
+    "question": "do you have fitting rooms",
+    "answer": "Yes, all our stores have spacious fitting rooms. We limit to 8 items at a time. Our associates are happy to bring you different sizes or colors while you try on. Fitting rooms are sanitized regularly for your safety.",
+    "keywords": ["fitting room", "dressing room", "try on", "change room"]
+  },
+  {
+    "id": 29,
+    "category": "loyalty",
+    "question": "do you have a loyalty program",
+    "answer": "Yes, join our free Rewards Program! Earn 1 point for every $1 spent. 100 points = $5 reward. Members also get birthday rewards, exclusive discounts, and early access to sales.",
+    "keywords": ["loyalty", "rewards", "points", "membership", "loyalty program", "rewards card"]
+  },
+  {
+    "id": 30,
+    "category": "loyalty",
+    "question": "how do I join the loyalty program",
+    "answer": "Joining is easy and free! 1) In-store: Ask any associate at checkout, 2) Online: Create an account and opt-in during registration, 3) Mobile app: Download our app and sign up.",
+    "keywords": ["join loyalty", "sign up rewards", "become member", "how to join"]
+  },
+  {
+    "id": 31,
+    "category": "store_policies",
+    "question": "do you allow pets in the store",
+    "answer": "Service animals are always welcome. For the safety of all customers, we ask that non-service animals remain outside. Please speak with a manager if you have specific needs or questions.",
+    "keywords": ["pets", "dogs", "animals", "service animal", "pet policy"]
+  },
+  {
+    "id": 32,
+    "category": "store_policies",
+    "question": "what is your coupon policy",
+    "answer": "We accept one manufacturer coupon and one store coupon per item. Coupons cannot be combined with other offers unless specified. Digital coupons from our app must be scanned at checkout.",
+    "keywords": ["coupon", "coupons", "discount code", "promo code", "voucher"]
+  },
+  {
+    "id": 33,
+    "category": "store_policies",
+    "question": "do you price adjust for sales",
+    "answer": "If an item you purchased goes on sale within 7 days of your purchase, bring your receipt to customer service and we'll refund the difference as store credit. Excludes Black Friday and clearance events.",
+    "keywords": ["price adjust", "adjustment", "sale price", "price drop", "after purchase"]
+  },
+  {
+    "id": 34,
+    "category": "services",
+    "question": "do you offer gift wrapping",
+    "answer": "Yes! We offer professional gift wrapping services for $3.99 per item. Choose from seasonal designs, and we'll add a gift receipt and message. During holidays, we offer complimentary gift wrapping for purchases over $100.",
+    "keywords": ["gift wrap", "gift wrapping", "wrapping", "gift bag", "present"]
+  },
+  {
+    "id": 35,
+    "category": "services",
+    "question": "what is your customer service number",
+    "answer": "Our customer service team is available at 1-800-555-0123, Monday-Friday: 8 AM to 10 PM EST, Saturday-Sunday: 9 AM to 8 PM EST. You can also email us at support@store.com.",
+    "keywords": ["customer service", "phone number", "contact", "call", "support", "help line"]
+  },
+  {
+    "id": 36,
+    "category": "location",
+    "question": "where are you located",
+    "answer": "We have multiple locations! Our flagship store is at 123 Main Street, Downtown. We also have locations at Westfield Mall, Eastside Plaza, and Northgate Shopping Center. Which location is closest to you?",
+    "keywords": ["location", "address", "store location", "near me", "directions", "where are you"]
+  },
+  {
+    "id": 37,
+    "category": "parking",
+    "question": "do you have parking",
+    "answer": "Yes, all our locations have free parking available. Our flagship store has a dedicated parking garage with 500+ spaces. The first 2 hours are free with validation.",
+    "keywords": ["parking", "park", "car park", "parking lot", "garage"]
+  },
+  {
+    "id": 38,
+    "category": "damaged",
+    "question": "what if my product is damaged",
+    "answer": "If you receive a damaged product, please contact customer service within 48 hours of delivery at 1-800-555-0123 or email photos of the damage to support@store.com. We'll provide a full refund or send a replacement immediately at no cost to you.",
+    "keywords": ["damaged", "broken", "defective", "not working", "faulty", "cracked"]
+  },
+  {
+    "id": 39,
+    "category": "size",
+    "question": "what sizes do you carry",
+    "answer": "We carry a wide range of sizes from XS to 3XL in most styles. Plus sizes and petite sizes are available in select departments. If you don't see your size, ask an associate about special ordering options.",
+    "keywords": ["sizes", "size chart", "fit", "small", "medium", "large", "xl", "plus size"]
+  },
+  {
+    "id": 40,
+    "category": "inventory",
+    "question": "do you have this in stock",
+    "answer": "I'd be happy to check inventory for you! In our system, I can see real-time stock levels. Could you tell me which specific item you're looking for, or better yet, visit our website to check in-store availability at your local branch.",
+    "keywords": ["in stock", "availability", "available", "do you have", "carry this"]
+  },
+  {
+    "id": 41,
+    "category": "thanks",
+    "question": "thank you",
+    "answer": "You're very welcome! It's my pleasure to help. Is there anything else I can assist you with today?",
+    "keywords": ["thanks", "thank you", "appreciate", "grateful"]
+  },
+  {
+    "id": 42,
+    "category": "farewell",
+    "question": "goodbye",
+    "answer": "Thank you for visiting! Have a wonderful day, and please come back if you have any more questions! 👋",
+    "keywords": ["bye", "goodbye", "see you", "later", "exit", "quit"]
+  },
+  {
+    "id": 43,
+    "category": "help",
+    "question": "can you help me",
+    "answer": "Of course! I'm here to help. What do you need assistance with? You can ask me about returns, store hours, products, exchanges, gift cards, or any other questions about our store.",
+    "keywords": ["help", "assist", "support", "can you help", "need help"]
+  },
+  {
+    "id": 44,
+    "category": "capabilities",
+    "question": "what can you do",
+    "answer": "I can help you with questions about our store policies, return information, store hours, product availability, exchanges, gift cards, and more. I'm also happy to answer general questions or just chat! What would you like to know?",
+    "keywords": ["what can you do", "capabilities", "features", "functions", "abilities"]
+  }
+]
